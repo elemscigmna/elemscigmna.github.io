@@ -1,0 +1,32 @@
+<div class="lab-container">
+  <h2>설탕의 용해와 용액 실험실</h2>
+  
+  <div class="controls">
+    <div class="info-group">
+      <p>🧪 실험 용질: <span class="highlight-text">갈색 설탕</span></p>
+    </div>
+    
+    <div class="slider-group">
+      <label for="temp-slider">물의 온도: <span id="temp-display" class="highlight">20</span> ℃</label>
+      <input type="range" id="temp-slider" min="0" max="100" value="20">
+    </div>
+    
+    <div class="slider-group">
+      <label for="amount-slider">넣은 설탕의 양: <span id="amount-display" class="highlight">50</span> g</label>
+      <input type="range" id="amount-slider" min="0" max="250" value="50" step="5">
+    </div>
+  </div>
+
+  <div class="experiment-area">
+    <div class="beaker">
+      <div class="water" id="water"></div>
+      <div class="solute-pile" id="solute-pile"></div>
+    </div>
+  </div>
+
+  <div class="result-panel">
+    <p>녹은 양: <span id="dissolved-text" class="result-val">0 g</span></p>
+    <p>바닥에 남은 양: <span id="undissolved-text" class="result-val error">0 g</span></p>
+    <p id="feedback-text" class="feedback">모두 투명하게 녹았습니다!</p>
+  </div>
+</div>
